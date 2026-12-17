@@ -1,3 +1,12 @@
+## Rust design and testing
+
+- Use ownership and borrowing deliberately. Avoid unnecessary clones and prefer ownership transfer or message passing when coordinating tasks.
+- Minimize shared mutable state. Avoid mutable globals and singletons. When using `Arc<Mutex<T>>`, explain the shared invariant and keep critical sections small.
+- Model distinct states with enums and use types to prevent invalid combinations where practical. Test accepted and rejected transitions.
+- Keep transport and I/O separate from parsing and domain logic. Test codecs with round trips, known fixtures and invalid input.
+- Propagate recoverable errors with context. In production paths, use `unwrap()` or `expect()` only when a documented invariant guarantees success.
+- Run applicable Clippy checks and tests before committing. Follow the repository's feature matrix and lockfile policy.
+
 ## Mandatory Rust formatting
 
 Whenever Rust source code is created or modified, agents MUST run the following commands from the repository root before committing or pushing:
