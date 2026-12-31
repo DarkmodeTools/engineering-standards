@@ -5,7 +5,7 @@
 ## Adopt the standards
 
 1. Copy the baseline into a new project's AGENTS.md. In an existing project, reconcile it with local rules and preserve stricter constraints.
-2. Append the applicable [Rust](languages/rust.md) or [TypeScript](languages/typescript.md) instructions. In mixed projects, scope commands to the relevant packages. Match checks to the actual tooling and only describe automated fallbacks that are configured.
+2. Append the applicable [Rust](languages/rust.md), [TypeScript](languages/typescript.md), [Go](languages/go.md) or [C#](languages/csharp.md) instructions. In mixed projects, scope commands to the relevant packages. Match checks to the actual tooling and only describe automated fallbacks that are configured.
 3. Add local invariants and verification commands. Commit the result in the consuming repository so agents can work offline. Review future updates through pull requests.
 
 The Rust CI workflow remains a reference for `.github/workflows/ci.yml`.
